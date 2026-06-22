@@ -1,0 +1,118 @@
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Arquivos de backup/editor
+*~
+*.swp
+*.swo
+*.tmp
+*.temp
+*.bak
+*.orig
+*.rej
+*.kate-swp
+*.sublime-project
+*.sublime-workspace
+
+# IDEs e editores
+.vscode/
+.idea/
+*.code-workspace
+*.log
+
+# Arquivos de ambiente Python
+env/
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.python-version
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+ipython_config.py
+
+# Cache e metadados
+.pytest_cache/
+.mypy_cache/
+.pytype/
+celerybeat-schedule
+coverage.xml
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dados e arquivos grandes
+*.xlsx
+*.xls
+*.csv
+*.tsv
+*.pdf
+*.qvd
+*.parquet
+*.pkl
+*.joblib
+*.ndjson
+*.jsonl
+*.gz
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.rar
+*.7z
+*.bz2
+*.xz
+
+# Pastas de dados e arquivos grandes do projeto
+99 - Arquivos Grandes/
+COD_PY/
+
+# Arquivos temporários do sistema
+*.lock
+*.pid
+*.seed
+*.pid.lock
+
+# Outros
+*.log
+*.cache
+*.class
+*.db
+*.sqlite3
+*.sqlite
+*.bak
+*.orig
+
+# Arquivos gerados pelo macOS
+.AppleDouble
+.LSOverride
+
+# Arquivos de snapshot de instalação
+dist/
+build/
+*.egg-info/
+.eggs/
+
+# Arquivos de configuração sensíveis
+.env
+.env.*
+credentials.yml
+secrets.yml
+
+# Arquivo ZIP de backup/transferência
+drive-download-20260304T223513Z-3-001.zip
+drive-download-20260304T223513Z-3-002.zip
+drive-download-20260304T223513Z-3-003.zip
+drive-download-20260304T223513Z-3-004.zip
