@@ -2,6 +2,9 @@
 
 Este guia apresenta passos para personalizar o terminal Linux, substituindo o Bash pelo Zsh, instalando Oh My Zsh, plugins úteis, fontes com ícones e o tema Powerlevel10k.
 
+Personalização criada pelo canal 'Leo Vargas'
+Link: https://www.youtube.com/watch?v=zqrUlHA8jTA&t=193s
+
 ## Antes de começar
 
 Atualize todos os pacotes do seu sistema operacional:
